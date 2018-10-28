@@ -1,0 +1,1 @@
+1、如果使用了vue-lazyload插件，打包出现external-helpers相关的错误，可以尝试将node_modules/vue-lazyload/.babelrc文件中的plugins中配置的“external-helpers”删除。
